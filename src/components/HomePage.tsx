@@ -87,7 +87,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               <p className="section-intro">{copy.proofIntro}</p>
             </div>
             <div className="proof-grid">
-              {copy.proof.map((item) => <article className="proof-card" key={item.href}><div className="proof-visual" aria-hidden="true"><div className={`proof-symbol proof-symbol-${index + 1}`}>{index === 0 ? "AWS" : "EKS"}</div><div className="proof-lines"><i /><i /><i /></div><span>{item.tag}</span></div><div className="proof-copy"><p className="proof-tag">{item.tag}</p><h3>{item.title}</h3><p>{item.text}</p><a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">{item.link}<span aria-hidden="true"> ↗</span></a></div></article>)}
+              {copy.proof.map((item) => <article className="proof-card" key={item.href}><div className="proof-visual"><img className="proof-diagram" src={item.image} alt={item.imageAlt} loading="lazy" decoding="async" /></div><div className="proof-copy"><p className="proof-tag">{item.tag}</p><h3>{item.title}</h3><p>{item.text}</p><a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">{item.link}<span aria-hidden="true"> ↗</span></a></div></article>)}
             </div>
           </div>
         </section>
