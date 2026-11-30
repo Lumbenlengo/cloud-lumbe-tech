@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { HOME, LANGUAGES, SERVICE_META, SERVICES, homePath, servicePath, type Lang, type ServiceSlug } from "@/lib/content";
 
 function mailto(subject: string) {
@@ -11,7 +12,7 @@ export function SiteHeader({ lang, currentSlug }: { lang: Lang; currentSlug?: Se
     <header className="site-header">
       <div className="header-inner">
         <Link className="brand" href={homePath(lang)} aria-label="Lumbe Tech Cloud home">
-          <span className="brand-mark" aria-hidden="true"><span /></span>
+          <Image className="brand-logo" src="/clt-mark.webp" alt="" width={52} height={32} unoptimized />
           <span className="brand-word">lumbe<span>tech</span><small> CLOUD ENGINEERING</small></span>
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
@@ -41,7 +42,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
       <div className="footer-main wrap">
         <div className="footer-brand-block">
           <Link className="brand brand-footer" href={homePath(lang)}>
-            <span className="brand-mark" aria-hidden="true"><span /></span>
+            <Image className="brand-logo" src="/clt-mark.webp" alt="" width={52} height={32} unoptimized />
             <span className="brand-word">lumbe<span>tech</span><small> CLOUD ENGINEERING</small></span>
           </Link>
           <p>{copy.footerLine}</p>

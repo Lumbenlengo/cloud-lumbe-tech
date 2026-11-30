@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { HOME, SERVICE_META, SERVICES, servicePath, type Lang } from "@/lib/content";
 import { ContactLink, SiteFooter, SiteHeader } from "@/components/SiteChrome";
 
@@ -44,14 +45,17 @@ export default function HomePage({ lang }: { lang: Lang }) {
             <p className="section-intro">{copy.servicesIntro}</p>
           </div>
           <div className="service-grid">
-            {SERVICE_META.map(({ slug, icon, number }) => {
+            {SERVICE_META.map(({ slug, icon, number, tools }) => {
               const service = SERVICES[lang][slug];
               return (
                 <article className="service-card" key={slug}>
-                  <div className="service-card-top"><span className="service-icon" aria-hidden="true">{icon}</span><span className="service-number">{number}</span></div>
+                  <div className="service-card-top"><span className="service-icon" aria-hidden="true"><Image src={icon} alt="" width={48} height={48} unoptimized /></span><span className="service-number">{number}</span></div>
                   <p className="service-kicker">{service.kicker}</p>
                   <h3>{service.title}</h3>
                   <p className="service-description">{service.card}</p>
+                  <div className="service-aws-icons" aria-label="AWS services used">
+                    {tools.map((tool) => <span className="service-aws-icon" key={tool.name} title={tool.name}><Image src={tool.src} alt={tool.name} width={28} height={28} unoptimized /></span>)}
+                  </div>
                   <Link className="button button-outline button-small service-button" href={servicePath(lang, slug)}>{copy.cardCta}<span aria-hidden="true"> ↗</span></Link>
                 </article>
               );
@@ -87,15 +91,15 @@ export default function HomePage({ lang }: { lang: Lang }) {
               <p className="section-intro">{copy.proofIntro}</p>
             </div>
             <div className="proof-grid">
-              {copy.proof.map((item, index) => <article className="proof-card" key={item.href}><div className="proof-visual" aria-hidden="true"><div className={`proof-symbol proof-symbol-${index + 1}`}>{index === 0 ? "AWS" : "EKS"}</div><div className="proof-lines"><i /><i /><i /></div><span>{item.tag}</span></div><div className="proof-copy"><p className="proof-tag">{item.tag}</p><h3>{item.title}</h3><p>{item.text}</p><a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">{item.link}<span aria-hidden="true"> ↗</span></a></div></article>)}
+              {copy.proof.map((item) => <article className="proof-card" key={item.href}><div className="proof-visual"><img className="proof-diagram" src={item.image} alt={item.imageAlt} loading="lazy" decoding="async" /></div><div className="proof-copy"><p className="proof-tag">{item.tag}</p><h3>{item.title}</h3><p>{item.text}</p><a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">{item.link}<span aria-hidden="true"> ↗</span></a></div></article>)}
             </div>
           </div>
         </section>
 
         <section className="about-section" id="about">
           <div className="wrap about-layout section">
-            <div className="about-monogram" aria-hidden="true"><span>PL</span><i>PT · AWS</i></div>
-            <div className="about-copy"><p className="eyebrow">{copy.aboutEyebrow}</p><h2>{copy.aboutTitle}</h2><p>{copy.aboutText}</p><div className="credential-list">{copy.credentials.map((item) => <span key={item}><b>✓</b>{item}</span>)}</div><p className="education-note">{copy.education}</p><ContactLink lang={lang} label={copy.navCta} subject="Conversation with Lumbe Tech Cloud" /></div>
+            <div className="about-photo-frame"><Image className="about-photo" src="/patricio-profile.webp" alt="Patricio Lumbe" width={520} height={560} unoptimized /></div>
+            <div className="about-copy"><p className="eyebrow">{copy.aboutEyebrow}</p><h2>{copy.aboutTitle}</h2><p>{copy.aboutText}</p><div className="credential-list">{copy.credentials.slice(0, 2).map((item) => <span key={item}><b>✓</b>{item}</span>)}</div><div className="education-note"><strong>{copy.credentials[2]}</strong><span aria-hidden="true">·</span><span>{copy.education}</span></div><ContactLink lang={lang} label={copy.navCta} subject="Conversation with Lumbe Tech Cloud" /></div>
           </div>
         </section>
 
