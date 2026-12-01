@@ -24,13 +24,13 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "Lumbe Tech Cloud",
-    title: "Lumbe Tech Cloud | AWS Cloud Engineering for Business",
+    title: "Lumbe Tech Cloud | AWS Cost Optimization and Security",
     description: "Understand your AWS costs, review your security and work directly with the engineer.",
     locale: "en_US",
   },
   twitter: {
     card: "summary",
-    title: "Lumbe Tech Cloud | AWS Cloud Engineering for Business",
+    title: "Lumbe Tech Cloud | AWS Cost Optimization and Security",
     description: "AWS Cost Optimization and Security Reviews for growing businesses.",
   },
   robots: {
