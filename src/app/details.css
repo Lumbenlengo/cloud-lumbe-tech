@@ -44,3 +44,14 @@
 .not-found h1 { margin-bottom: 12px; font-size: 44px; }
 .not-found p { max-width: 500px; color: var(--muted); }
 
+
+
+.service-walkthrough-section {
+  background: #f7fafc;
+  border-block: 1px solid #e4edf3;
+}
+.service-walkthrough-section .section { padding-block: 64px; }
+.service-walkthrough-section .section-heading { margin-bottom: 20px; }
+@media (max-width: 720px) {
+  .service-walkthrough-section .section { padding-block: 48px; }
+}
