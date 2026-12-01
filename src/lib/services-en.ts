@@ -14,35 +14,35 @@ const make = (
 });
 
 export const SERVICES_EN: Record<ServiceSlug, ServiceCopy> = {
-  finops: make(
-    "AWS Cost Optimization and FinOps",
-    "Understand your AWS bill, remove avoidable waste and give your team a clear plan for better cloud spending.",
-    "Cloud costs should support the business, not surprise it at the end of the month. I review how your AWS resources are used and identify changes worth checking.",
-    "Oversized compute, idle environments, storage choices, data transfer and network charges can quietly add up. Cost reports show what was spent, but do not always explain why or what is safe to change.",
-    "I review billing evidence alongside architecture and actual workload usage. You receive practical improvements ordered by likely value, effort and operational risk. I do not recommend cutting resources blindly.",
-    ["See the services and environments driving spend.", "Find idle or oversized resources and better usage patterns.", "Prioritize savings without putting availability at risk."],
-    ["A cost findings register with evidence and recommendations.", "A roadmap covering quick wins and engineering changes.", "A short summary for business and technical stakeholders."],
-    ["Agree the accounts, billing period and workload scope.", "Review cost data, tags, usage and architecture choices.", "Validate each opportunity and explain its trade offs.", "Agree whether implementation is needed."],
-    [{q:"Do you guarantee a fixed percentage of savings?",a:"No. Every AWS environment is different. I quantify opportunities from available billing and usage evidence and explain any assumptions."},{q:"Will you switch off resources during the review?",a:"No. The assessment is read only unless we separately agree an implementation. Any change is discussed and approved first."},{q:"What do you need from us?",a:"Usually a defined billing period, relevant Cost Explorer or billing exports, and context about the workloads. We agree a secure access method before starting."}],
-    "Get a clearer picture of your AWS spend",
-    "Start with a focused review of the costs that matter most to your business.",
-    "Discuss cost optimization"
+    finops: make(
+    "AWS Cost Optimization",
+    "Understand what drives your AWS bill and where spending may be avoidable.",
+    "I review your AWS billing and usage evidence to identify the main cost drivers and practical changes worth checking. You can start with a free AWS Cost Snapshot.",
+    "Idle resources, oversized compute, storage choices, data transfer and network charges can quietly increase the bill. A cost report shows what was spent, but it does not always explain what is safe to change.",
+    "I review billing evidence alongside architecture and actual workload usage. You receive practical findings ordered by likely value, effort and operational risk. I do not recommend cutting resources blindly.",
+    ["See the main services and workloads driving spend.","Identify up to three practical opportunities to investigate.","Understand the estimated monthly impact when the data supports it."],
+    ["A short summary of the selected billing period.","Up to three cost findings with evidence and confidence notes.","Practical next steps, including risks and assumptions."],
+    ["Agree one AWS account and one billing period.","I explain which billing information is needed and how to share it safely.","I review the evidence and record assumptions and confidence.","I deliver the report within 2 to 3 business days after receiving the agreed data."],
+    [{"q":"Do you guarantee a fixed percentage of savings?","a":"No. I estimate opportunities only when the billing and usage evidence supports them. Actual savings depend on approved changes and later usage."},{"q":"Do you need access to our AWS account?","a":"Not for the first email. I explain what billing information to share after we speak. If a deeper review later needs account access, we agree minimum read-only permissions first."},{"q":"Will you change or switch off resources during the snapshot?","a":"No. The snapshot is read-only. Any implementation is a separate piece of work and needs your approval."},{"q":"What do you need from us to get started?","a":"Only your company name and the billing period in the first email. I then explain which billing data is needed."}],
+    "Start with a free AWS Cost Snapshot",
+    "Email me your company name and billing period. After I receive the agreed billing information, I deliver the report within 2 to 3 business days. If you want to act on a finding, I can prepare a separate implementation proposal with scope, timing and price. Nothing starts until you approve it.",
+    "Get a free AWS Cost Snapshot"
   ),
   security: make(
-    "AWS Security and Compliance Readiness",
-    "Find risky configurations, tighten access and make your security posture easier to understand and improve.",
-    "Good cloud security is built from clear access rules, sensible network boundaries, protected data and logs that help you understand what happened.",
-    "Public resources, permissions that are too broad, missing encryption, unmanaged secrets and incomplete audit logs are easy to overlook as a cloud environment grows. Teams need to know which gaps matter and how to address them.",
-    "I review the AWS controls relevant to your environment, including IAM, network exposure, encryption, secrets, logging, backup coverage and services such as GuardDuty, Security Hub, AWS Config and WAF where appropriate.",
-    ["Understand the most important risks and why they matter.", "Improve access control and reduce unnecessary exposure.", "Give auditors and internal teams clearer evidence and ownership."],
-    ["A security findings register with evidence and severity.", "A remediation plan ordered by risk, effort and dependencies.", "A summary of the scope reviewed and any limitations."],
-    ["Define account scope, important workloads and review boundaries.", "Use read only access and approved evidence sources wherever possible.", "Validate findings in context instead of copying scanner output.", "Agree remediation priorities with your technical stakeholders."],
-    [{q:"Is this a formal compliance certification?",a:"No. It is a technical security and readiness assessment. A formal audit or certification requires a separate scope and an accredited body where applicable."},{q:"Do you make changes during the assessment?",a:"No. The review is read only. Remediation is a separate step with explicit approval and a change plan."},{q:"Can this work alongside our security team?",a:"Yes. I can support your internal security team, MSP or compliance lead and provide evidence they can use."}],
-    "Know where your AWS security stands",
-    "We can start with a clear review scope and a practical discussion about your current controls.",
-    "Discuss AWS security"
+    "AWS Security Review",
+    "Find risky access, exposed resources and missing security controls.",
+    "I review the AWS security settings that matter to your environment and explain which findings need attention first. This is a technical, evidence-based review, not a formal compliance certification.",
+    "Public resources, broad permissions, missing encryption, unmanaged secrets and incomplete audit logs can go unnoticed as an environment grows. Teams need a clear view of the risks and what to address first.",
+    "I review the agreed AWS accounts and workloads using read-only access wherever possible. I validate findings in context, rank them by severity and effort, and document a practical remediation plan.",
+    ["Understand the main risks and why they matter.","Tighten access and reduce unnecessary exposure.","Give your team clear evidence and a realistic remediation order."],
+    ["A security findings register with evidence and severity.","A remediation plan ordered by risk, effort and dependencies.","A summary of the scope reviewed and its limitations."],
+    ["Agree the accounts, workloads and boundaries of the review.","Use read-only permissions and approved evidence sources wherever possible.","Validate each finding in context and discuss priorities.","Agree a separate implementation scope if you want changes made."],
+    [{"q":"Is this a formal compliance certification?","a":"No. It is a technical security review. A formal audit or certification requires a separate scope and an accredited body where applicable."},{"q":"Do you make changes during the review?","a":"No. The review is read-only. Remediation is separate and starts only after you approve the proposed changes."},{"q":"Can you work with our internal security team?","a":"Yes. I can work alongside your security team, MSP or compliance lead and provide findings they can review."}],
+    "Understand your AWS security risks",
+    "Tell me which AWS environment you want reviewed. I will help define the scope, access requirements, deliverables and price before any work begins.",
+    "Discuss an AWS Security Review"
   ),
-  migration: make(
+migration: make(
     "AWS Cloud Architecture and Migration",
     "Move workloads or improve an existing setup with a secure, well planned AWS architecture.",
     "A move to AWS should make systems easier to operate and grow. The right plan starts with business needs, not a list of services to deploy.",
