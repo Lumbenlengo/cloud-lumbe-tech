@@ -6,10 +6,10 @@ const siteUrl = "https://cloud.lumbetech.com";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Lumbe Tech Cloud | AWS Cloud Engineering for Business",
+    default: "Lumbe Tech Cloud | AWS Cost Optimization and Security",
     template: "%s | Lumbe Tech Cloud",
   },
-  description: "Practical AWS cloud engineering for businesses. Cost optimization, security, migration, backup, monitoring and DevOps services.",
+  description: "AWS Cost Optimization and Security Reviews for growing businesses. Start with a free AWS Cost Snapshot and work directly with the engineer.",
   applicationName: "Lumbe Tech Cloud",
   alternates: {
     canonical: "/",
@@ -24,14 +24,14 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     siteName: "Lumbe Tech Cloud",
-    title: "Lumbe Tech Cloud | AWS Cloud Engineering for Business",
-    description: "Secure your cloud, control AWS spend and build reliable systems with practical engineering.",
+    title: "Lumbe Tech Cloud | AWS Cost Optimization and Security",
+    description: "Understand your AWS costs, review your security and work directly with the engineer.",
     locale: "en_US",
   },
   twitter: {
     card: "summary",
-    title: "Lumbe Tech Cloud | AWS Cloud Engineering for Business",
-    description: "Practical AWS cloud engineering for businesses.",
+    title: "Lumbe Tech Cloud | AWS Cost Optimization and Security",
+    description: "AWS Cost Optimization and Security Reviews for growing businesses.",
   },
   robots: {
     index: true,

@@ -5,7 +5,7 @@ import { SERVICES_FR } from "./services-fr";
 import { SERVICES_ES } from "./services-es";
 import type { Lang, ServiceSlug, ServiceCopy } from "./types";
 
-export type { Lang, ServiceSlug, ServiceCopy } from "./types";
+export type { Lang, ServiceSlug, ServiceCopy, HomeCopy } from "./types";
 export { HOME, LANGUAGES, SERVICE_META };
 
 export const SERVICES = {
