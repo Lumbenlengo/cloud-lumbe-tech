@@ -21,9 +21,11 @@ export default function HomePage({ lang }: { lang: Lang }) {
         </div>
         <p className="service-kicker">{service.kicker}</p><h3>{service.title}</h3>
         <p className="service-description">{service.card}</p>
-        <div className="service-aws-icons" aria-label="AWS services used">
-          {item.tools.map((tool) => <span className="service-aws-icon" key={tool.name} title={tool.name}><Image src={tool.src} alt={tool.name} width={28} height={28} unoptimized /></span>)}
-        </div>
+        {priority && (
+          <div className="service-aws-icons" aria-label="AWS services used">
+            {item.tools.map((tool) => <span className="service-aws-icon" key={tool.name} title={tool.name}><Image src={tool.src} alt={tool.name} width={28} height={28} unoptimized /></span>)}
+          </div>
+        )}
         <Link className="button button-outline button-small service-button" href={servicePath(lang,item.slug)}>{copy.cardCta}<span aria-hidden="true"> ↗</span></Link>
       </article>
     );
@@ -63,7 +65,10 @@ export default function HomePage({ lang }: { lang: Lang }) {
               <ul>{copy.snapshot.items.map(item=><li key={item}>{item}</li>)}</ul><p className="snapshot-delivery">{copy.snapshot.delivery}</p>
             </div>
             <aside className="snapshot-side"><h3>{copy.snapshot.startTitle}</h3><p>{copy.snapshot.startText}</p>
-              <div className="snapshot-fields"><span>{copy.snapshot.companyLabel}</span><span>{copy.snapshot.periodLabel}</span></div>
+              <ul className="snapshot-email-details">
+                <li>{copy.snapshot.companyLabel}</li>
+                <li>{copy.snapshot.periodLabel}</li>
+              </ul>
               <a className="button button-primary" href={snapshotHref}>{copy.snapshot.cta}<span aria-hidden="true"> ↗</span></a>
               <p className="snapshot-no-access">{copy.snapshot.noAccess}</p><p className="snapshot-next-step">{copy.snapshot.nextStep}</p>
             </aside>
@@ -95,6 +100,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             <div className="proof-copy"><p className="proof-tag">{item.tag}</p><h3>{item.title}</h3><p>{item.text}</p><a className="text-link" href={item.href} target="_blank" rel="noopener noreferrer">{item.link}<span aria-hidden="true"> ↗</span></a></div>
           </article>)}</div>
           <div className="video-walkthrough"><div className="video-placeholder" aria-label={copy.video.badge}>
+            <img className="video-placeholder-diagram" src={copy.proof[1].image} alt="" aria-hidden="true" loading="lazy" decoding="async" />
             <span className="video-play-mark" aria-hidden="true">▶</span><span className="video-coming-soon">{copy.video.badge}</span>
           </div><div className="video-copy"><p className="eyebrow">{copy.video.eyebrow}</p><h3>{copy.video.title}</h3><p>{copy.video.text}</p>
             <a className="text-link" href={copy.proof[1].href} target="_blank" rel="noopener noreferrer">{copy.video.linkText}<span aria-hidden="true"> ↗</span></a>

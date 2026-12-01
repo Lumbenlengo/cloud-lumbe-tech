@@ -392,3 +392,96 @@ body { background: #fff; color: #071d32; font-size: 17px; }
   .hero-availability { font-size:12.5px; }
 }
 @media (max-width:390px) { .other-service-grid { grid-template-columns:1fr; } }
+
+
+/* Editorial and service-page refinements */
+.snapshot-email-details {
+  display: grid;
+  gap: 7px;
+  margin: 17px 0;
+  padding-left: 19px;
+  color: #38536a;
+  font-size: 13px;
+  line-height: 1.65;
+}
+.snapshot-email-details li { padding-left: 2px; }
+.service-card-secondary {
+  background: #fbfdff;
+  border-color: #e4edf3;
+  box-shadow: none;
+}
+.service-card-secondary .service-icon {
+  border-color: #e8f0f5;
+  background: #fff;
+  opacity: .78;
+}
+.service-card-secondary .service-number { color: #8ca2b2; }
+.service-card-secondary .service-button {
+  border-color: #dce6ed;
+  color: #50697d;
+  background: transparent;
+}
+.video-placeholder {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.video-placeholder-diagram {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .24;
+  filter: saturate(.72) contrast(.92);
+}
+.video-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(125deg, rgba(5,24,41,.78), rgba(7,40,65,.58));
+}
+.video-placeholder .video-play-mark,
+.video-placeholder .video-coming-soon {
+  position: relative;
+  z-index: 2;
+}
+.service-video-placeholder {
+  position: relative;
+  min-height: 205px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #c9dce9;
+  border-radius: 16px;
+  background: linear-gradient(125deg, #08243d, #174c70);
+}
+.service-video-placeholder::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(5,24,41,.78), rgba(7,40,65,.58));
+}
+.service-video-icon {
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  object-fit: contain;
+  opacity: .2;
+  filter: grayscale(.25);
+}
+.service-video-overlay {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  color: #fff;
+}
+@media (max-width: 720px) {
+  .service-video-placeholder { min-height: 175px; }
+  .service-video-icon { width: 190px; height: 190px; }
+}

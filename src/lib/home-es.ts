@@ -9,7 +9,7 @@ export const HOME_ES: HomeCopy = {
   ],
   "navCta": "Hablar conmigo",
   "eyebrow": "OPTIMIZACIÓN DE COSTES AWS",
-  "heroTitle": "Descubre adónde va tu dinero en AWS.",
+  "heroTitle": "Descubre adónde va tu dinero en AWS",
   "heroText": "Reviso tus costes AWS para encontrar gastos evitables o recursos sobredimensionados. Recibes conclusiones claras y acciones prácticas que puedes valorar.",
   "primaryCta": "Solicitar una revisión gratuita de costes AWS",
   "heroNote": "No necesito acceso a tu cuenta AWS para recibir el primer email. No hago cambios sin tu aprobación.",
@@ -22,15 +22,15 @@ export const HOME_ES: HomeCopy = {
     "Sin intermediarios"
   ],
   "servicesEyebrow": "SERVICIOS AWS",
-  "servicesTitle": "Empieza por el problema que necesitas resolver.",
-  "servicesIntro": "Doy prioridad a los dos temas más fáciles de evaluar y explicar: costes cloud y seguridad AWS. Los otros servicios siguen disponibles.",
+  "servicesTitle": "Empieza por el problema que necesitas resolver",
+  "servicesIntro": "La mayoría de las empresas quiere resolver primero dos temas: los costes cloud y la seguridad AWS. Por ahí empiezo. Los demás servicios están disponibles cuando los necesites.",
   "priorityLabel": "EMPIEZA AQUÍ",
   "otherServicesTitle": "Otros servicios de ingeniería AWS",
   "otherServicesIntro": "También trabajo en arquitectura, migración, copias de seguridad, monitorización y pipelines de entrega.",
   "cardCta": "Ver el servicio",
   "snapshot": {
     "eyebrow": "REVISIÓN GRATUITA DE COSTES AWS",
-    "title": "Empieza con una revisión sencilla de tus costes AWS.",
+    "title": "Empieza con una revisión sencilla de tus costes AWS",
     "intro": "Reviso una cuenta AWS y un periodo de facturación acordado. Recibes un informe breve con los principales factores de coste y hasta tres acciones que merece la pena investigar.",
     "items": [
       "Un resumen claro de los principales costes AWS.",
@@ -50,7 +50,7 @@ export const HOME_ES: HomeCopy = {
     "emailThanks": "Gracias."
   },
   "outcomesEyebrow": "LO QUE DEBE RESOLVER LA INGENIERÍA AWS",
-  "outcomesTitle": "Una cloud más fácil de gestionar.",
+  "outcomesTitle": "Una cloud más fácil de gestionar",
   "outcomes": [
     {
       "title": "Entender el gasto",
@@ -66,7 +66,7 @@ export const HOME_ES: HomeCopy = {
     }
   ],
   "processEyebrow": "UNA FORMA CLARA DE TRABAJAR",
-  "processTitle": "Un camino claro desde el primer email hasta la entrega.",
+  "processTitle": "Un camino claro desde el primer email hasta la entrega",
   "processIntro": "Sabes qué voy a revisar, qué podría cambiar y qué recibirás. Acordamos el alcance antes de empezar.",
   "steps": [
     {
@@ -87,7 +87,7 @@ export const HOME_ES: HomeCopy = {
     }
   ],
   "proofEyebrow": "PROYECTOS PÚBLICOS DE INGENIERÍA AWS",
-  "proofTitle": "Mira cómo construyo y pruebo sistemas AWS.",
+  "proofTitle": "Mira cómo construyo y pruebo sistemas AWS",
   "proofIntro": "Explora la arquitectura y el código de dos proyectos personales de ingeniería.",
   "proofNotice": "Son proyectos personales, no casos de clientes. Muestran mi trabajo técnico, no resultados entregados a empresas.",
   "proof": [
@@ -112,13 +112,13 @@ export const HOME_ES: HomeCopy = {
   ],
   "video": {
     "eyebrow": "DEMOSTRACIÓN EN VÍDEO",
-    "title": "Mira cómo funciona la plataforma.",
+    "title": "Mira cómo funciona la plataforma",
     "text": "Estoy preparando un breve vídeo Loom sobre la arquitectura, la seguridad y el proceso de despliegue. El código y el diagrama original ya están disponibles.",
     "badge": "VÍDEO PRÓXIMAMENTE",
     "linkText": "Explorar el proyecto EKS en GitHub"
   },
   "aboutEyebrow": "CONTACTO DIRECTO. SIN INTERMEDIARIOS.",
-  "aboutTitle": "Trabajas directamente con el ingeniero.",
+  "aboutTitle": "Trabajas directamente con el ingeniero",
   "aboutText": "Soy Patrício Lumbe. Trabajo con infraestructura AWS y me centro en costes, seguridad y entregas fiables. Me encargo personalmente de la revisión técnica, la implementación y la entrega. Hablas directamente con quien hace el trabajo.",
   "credentials": [
     "AWS Certified Solutions Architect – Associate",
@@ -133,7 +133,7 @@ export const HOME_ES: HomeCopy = {
     "Recibes conclusiones claras, documentación y próximos pasos."
   ],
   "faqEyebrow": "INFORMACIÓN ÚTIL",
-  "faqTitle": "Preguntas antes de empezar.",
+  "faqTitle": "Preguntas antes de empezar",
   "faqs": [
     {
       "q": "¿Necesitas acceso completo a nuestra cuenta AWS?",
@@ -161,7 +161,7 @@ export const HOME_ES: HomeCopy = {
     }
   ],
   "contactEyebrow": "EMPIEZA POR TU FACTURA AWS",
-  "contactTitle": "Descubre qué te están diciendo tus costes AWS.",
+  "contactTitle": "Descubre qué te están diciendo tus costes AWS",
   "contactText": "Solicita una revisión gratuita de costes AWS. Revisaré la información acordada y te enviaré un informe breve con los hallazgos y próximos pasos.",
   "contactCta": "Solicitar revisión gratuita de costes AWS",
   "emailNote": "Sin formulario automático ni lista de correo. Se abrirá tu aplicación de email.",

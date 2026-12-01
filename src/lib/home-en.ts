@@ -9,7 +9,7 @@ export const HOME_EN: HomeCopy = {
   ],
   "navCta": "Talk to me",
   "eyebrow": "AWS COST OPTIMIZATION",
-  "heroTitle": "Find out where your AWS money goes.",
+  "heroTitle": "Find out where your AWS money goes",
   "heroText": "I review your AWS costs and show where spending may be avoidable or higher than it needs to be. You get clear findings and practical actions to consider.",
   "primaryCta": "Get a free AWS Cost Snapshot",
   "heroNote": "No AWS access is needed for the first email. I make no changes without your approval.",
@@ -22,15 +22,15 @@ export const HOME_EN: HomeCopy = {
     "Direct access to the engineer"
   ],
   "servicesEyebrow": "AWS SERVICES",
-  "servicesTitle": "Start with the problem you need to solve.",
-  "servicesIntro": "I focus first on the two issues that are easiest to assess and explain: cloud costs and AWS security. The other services remain available when you need them.",
+  "servicesTitle": "Start with the problem you need to solve",
+  "servicesIntro": "Most businesses want to solve two things first: cloud costs and AWS security. That's where I start. The other services are there when you need them.",
   "priorityLabel": "START HERE",
   "otherServicesTitle": "Other AWS engineering services",
   "otherServicesIntro": "I also work on architecture, migration, backups, monitoring and delivery pipelines.",
   "cardCta": "Explore service",
   "snapshot": {
     "eyebrow": "FREE AWS COST SNAPSHOT",
-    "title": "Start with a simple review of your AWS costs.",
+    "title": "Start with a simple review of your AWS costs",
     "intro": "I review one AWS account and one agreed billing period. You receive a short report with the main cost drivers and up to three practical actions worth investigating.",
     "items": [
       "A clear summary of the main AWS cost drivers.",
@@ -50,7 +50,7 @@ export const HOME_EN: HomeCopy = {
     "emailThanks": "Thank you."
   },
   "outcomesEyebrow": "WHAT GOOD AWS ENGINEERING SHOULD DO",
-  "outcomesTitle": "Make the cloud easier to run.",
+  "outcomesTitle": "Make the cloud easier to run",
   "outcomes": [
     {
       "title": "Know what drives spend",
@@ -66,7 +66,7 @@ export const HOME_EN: HomeCopy = {
     }
   ],
   "processEyebrow": "A CLEAR WAY OF WORKING",
-  "processTitle": "A clear path from first email to delivery.",
+  "processTitle": "A clear path from first email to delivery",
   "processIntro": "You know what I am reviewing, what I may change and what you will receive. I agree the scope before work begins.",
   "steps": [
     {
@@ -87,7 +87,7 @@ export const HOME_EN: HomeCopy = {
     }
   ],
   "proofEyebrow": "PUBLIC AWS ENGINEERING PROJECTS",
-  "proofTitle": "See how I build and test AWS systems.",
+  "proofTitle": "See how I build and test AWS systems",
   "proofIntro": "Explore the architecture and code behind two personal engineering projects.",
   "proofNotice": "These are personal engineering projects, not client case studies. They show my technical work, not results delivered for customers.",
   "proof": [
@@ -112,13 +112,13 @@ export const HOME_EN: HomeCopy = {
   ],
   "video": {
     "eyebrow": "VIDEO WALKTHROUGH",
-    "title": "See how the platform works.",
+    "title": "See how the platform works",
     "text": "A short Loom walkthrough of the architecture, security and deployment flow is being prepared. The project code and original architecture diagram are already available.",
     "badge": "VIDEO COMING SOON",
     "linkText": "Explore the EKS project on GitHub"
   },
   "aboutEyebrow": "DIRECT ACCESS. NO HAND-OFFS.",
-  "aboutTitle": "You work directly with the engineer.",
+  "aboutTitle": "You work directly with the engineer",
   "aboutText": "I'm Patrício Lumbe. I work on AWS infrastructure, with a focus on cost, security and reliable delivery. I handle the technical review, implementation and handover myself. You speak directly with the person doing the engineering.",
   "credentials": [
     "AWS Certified Solutions Architect – Associate",
@@ -133,7 +133,7 @@ export const HOME_EN: HomeCopy = {
     "You receive clear findings, documentation and next steps."
   ],
   "faqEyebrow": "GOOD TO KNOW",
-  "faqTitle": "Questions before we start.",
+  "faqTitle": "Questions before we start",
   "faqs": [
     {
       "q": "Do you need full access to our AWS account?",
@@ -161,7 +161,7 @@ export const HOME_EN: HomeCopy = {
     }
   ],
   "contactEyebrow": "START WITH YOUR AWS BILL",
-  "contactTitle": "Find out what your AWS costs are telling you.",
+  "contactTitle": "Find out what your AWS costs are telling you",
   "contactText": "Request a free AWS Cost Snapshot. I'll review the agreed billing information and send a short report with the main findings and practical next steps.",
   "contactCta": "Request a free AWS Cost Snapshot",
   "emailNote": "No automated form and no mailing list. Your email opens in your own mail application.",
